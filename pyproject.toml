@@ -1,0 +1,18 @@
+[project]
+name = "AskMyDocs"
+version = "0.1.0"
+description = "My UV-based Python project"
+dependencies = [
+    "chromadb>=1.0.20",
+    "langchain>=0.3.27",
+    "langchain-community>=0.3.29",
+    "langchain-core>=0.3.75",
+    "pymupdf>=1.26.4",
+    "pypdf>=6.0.0",
+    "sentence-transformers>=5.1.0",
+]
+
+[dependency-groups]
+dev = [
+    "ipykernel>=6.30.1",
+]
